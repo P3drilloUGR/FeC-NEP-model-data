@@ -1,5 +1,5 @@
 # FeC-NEP-model-data
-This is the data for the potential training of the paper : "Development of a MLIP under the NEP framework for radiation induced defects in ferrite and ferrous carbides" [1]. The potential is capable of reproducing key properties of ferrite and carbides as well as defective structures mixing FeC such as interstitials, interfaces, grain boundaries, surfaces.
+This is the data for the potential training of the paper : "Development of a MLIP under the NEP framework for radiation-induced defects in ferrite and cementite systems" [1]. The potential is capable of reproducing key properties of ferrite and carbides as well as defective structures mixing FeC such as interstitials, interfaces, grain boundaries, surfaces.
 
 ## How to use it 
 
